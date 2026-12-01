@@ -48,36 +48,6 @@ Video stories I produced for The Daily Universe.
 
 ::: {.g-col-12 .g-col-md-6 .story-card}
 
-<div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/5wiYbeDefJc" title="Scripture Central hosts annual Moroni Day celebration" loading="lazy" allowfullscreen></iframe></div>
-
-<div class="meta-line">Oct 3, 2026</div>
-
-### [Scripture Central hosts annual Moroni Day celebration](https://universe.byu.edu/metro/scripture-central-hosts-annual-moroni-day-celebration){target="_blank"}
-
-:::
-
-::: {.g-col-12 .g-col-md-6 .story-card}
-
-<div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/U3UlNiHSiGI" title="Sourdough: The nutrition behind the 'healthier bread'" loading="lazy" allowfullscreen></iframe></div>
-
-<div class="meta-line">Apr 14, 2026</div>
-
-### [Sourdough: The nutrition behind the 'healthier bread'](https://universe.byu.edu/metro/sourdough-the-nutrition-behind-the-healthier-bread){target="_blank"}
-
-:::
-
-::: {.g-col-12 .g-col-md-6 .story-card}
-
-<div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/EdXU55Q8dMc" title="Noteworthy a cappella group shares Christ's light through music" loading="lazy" allowfullscreen></iframe></div>
-
-<div class="meta-line">Jan 28, 2026</div>
-
-### [Noteworthy a cappella group shares Christ's light through music](https://universe.byu.edu/campus/noteworthy-a-capella-group-shares-christs-light-through-music){target="_blank"}
-
-:::
-
-::: {.g-col-12 .g-col-md-6 .story-card}
-
 <div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/4aiz2fwDVSY" title="Exploring the world of boxing fitness" loading="lazy" allowfullscreen></iframe></div>
 
 <div class="meta-line">Jan 14, 2026</div>
@@ -87,3 +57,5 @@ Video stories I produced for The Daily Universe.
 :::
 
 :::
+
+<p class="text-center my-4"><a class="btn btn-outline-primary" href="https://universe.byu.edu/sophia-howcroft" target="_blank">See all my work on The Daily Universe</a></p>

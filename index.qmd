@@ -30,7 +30,7 @@ I'm a multimedia storyteller and content producer with a background in journalis
 
 ::: {.g-col-12 .g-col-md-6 .card}
 
-<div class="meta-line">18 articles</div>
+<div class="meta-line">6 featured articles</div>
 
 ### [Daily Universe Writing](writing.qmd)
 News and feature stories reported for BYU's student newsroom.
@@ -39,7 +39,7 @@ News and feature stories reported for BYU's student newsroom.
 
 ::: {.g-col-12 .g-col-md-6 .card}
 
-<div class="meta-line">8 videos</div>
+<div class="meta-line">5 featured videos</div>
 
 ### [Universe Live Videos](videos.qmd)
 Short video stories, from OcTUBAfest to a dirt-free garden.
