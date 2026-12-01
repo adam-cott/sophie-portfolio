@@ -1,20 +1,20 @@
 ---
-title: "Sophie"
+title: "Sophia Howcroft"
 title-block-banner: false
 ---
 
 ::: {.hero-banner .text-center}
 
-<img src="images/profile.jpg" alt="Sophie" class="rounded-circle mb-3" width="280">
+<img src="images/profile.jpg" alt="Sophia Howcroft" class="rounded-circle mb-3" width="280">
 
-<h1>Sophie [Last Name]</h1>
+<h1>Sophia Howcroft</h1>
 
 <p class="hero-tagline">Your current role or school<br>Your focus area</p>
 
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN" class="btn btn-outline-primary btn-sm" target="_blank">
+<a href="https://www.linkedin.com/in/sophia-media/" class="btn btn-outline-primary btn-sm" target="_blank">
   <i class="fab fa-linkedin"></i> LinkedIn
 </a>
-<a href="mailto:YOUR-EMAIL" class="btn btn-outline-primary btn-sm">
+<a href="mailto:sophia.howcroft@gmail.com" class="btn btn-outline-primary btn-sm">
   <i class="fa-solid fa-envelope"></i> Email
 </a>
 

@@ -4,9 +4,9 @@ project:
 
 website:
   title: ""
-  description: "Sophie's portfolio."
+  description: "Sophia Howcroft's portfolio."
   open-graph:
-    site-name: Sophie
+    site-name: Sophia Howcroft
   twitter-card:
     card-style: summary
   favicon: images/favicon.png
