@@ -70,3 +70,5 @@ $RECYCLE.BIN/
 *.tmp
 *.temp
 **/*.quarto_ipynb
+
+.claude/

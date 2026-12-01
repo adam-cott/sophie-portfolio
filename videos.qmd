@@ -1,0 +1,89 @@
+---
+title: "Universe Live Videos"
+---
+
+Video stories I produced for The Daily Universe.
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-6 .story-card}
+
+<div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/JN5-aBgI07U" title="How one dirt-free garden plans to make an impact" loading="lazy" allowfullscreen></iframe></div>
+
+<div class="meta-line">Nov 24, 2026</div>
+
+### [How one dirt-free garden plans to make an impact](https://universe.byu.edu/metro/how-one-dirt-free-garden-plans-to-make-an-impact){target="_blank"}
+
+:::
+
+::: {.g-col-12 .g-col-md-6 .story-card}
+
+<div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/3ZiXcK2qNN8" title="BYU students cook up a storm in SFL food lab" loading="lazy" allowfullscreen></iframe></div>
+
+<div class="meta-line">Nov 5, 2026</div>
+
+### [BYU students cook up a storm in SFL food lab](https://universe.byu.edu/campus/byu-students-cook-up-a-storm-in-sfl-food-lab){target="_blank"}
+
+:::
+
+::: {.g-col-12 .g-col-md-6 .story-card}
+
+<div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/MsutBNIrGe4" title="BYU weather stations measure the changing seasons" loading="lazy" allowfullscreen></iframe></div>
+
+<div class="meta-line">Oct 28, 2026</div>
+
+### [BYU weather stations measure the changing seasons](https://universe.byu.edu/campus/byu-weather-stations-measure-the-changing-seasons){target="_blank"}
+
+:::
+
+::: {.g-col-12 .g-col-md-6 .story-card}
+
+<div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/fybJxXhKhh8" title="Brass musicians take center stage at BYU's OcTUBAfest" loading="lazy" allowfullscreen></iframe></div>
+
+<div class="meta-line">Oct 14, 2026</div>
+
+### [Brass musicians take center stage at BYU's OcTUBAfest](https://universe.byu.edu/campus/brass-musicians-take-center-stage-at-byus-octubafest){target="_blank"}
+
+:::
+
+::: {.g-col-12 .g-col-md-6 .story-card}
+
+<div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/5wiYbeDefJc" title="Scripture Central hosts annual Moroni Day celebration" loading="lazy" allowfullscreen></iframe></div>
+
+<div class="meta-line">Oct 3, 2026</div>
+
+### [Scripture Central hosts annual Moroni Day celebration](https://universe.byu.edu/metro/scripture-central-hosts-annual-moroni-day-celebration){target="_blank"}
+
+:::
+
+::: {.g-col-12 .g-col-md-6 .story-card}
+
+<div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/U3UlNiHSiGI" title="Sourdough: The nutrition behind the 'healthier bread'" loading="lazy" allowfullscreen></iframe></div>
+
+<div class="meta-line">Apr 14, 2026</div>
+
+### [Sourdough: The nutrition behind the 'healthier bread'](https://universe.byu.edu/metro/sourdough-the-nutrition-behind-the-healthier-bread){target="_blank"}
+
+:::
+
+::: {.g-col-12 .g-col-md-6 .story-card}
+
+<div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/EdXU55Q8dMc" title="Noteworthy a cappella group shares Christ's light through music" loading="lazy" allowfullscreen></iframe></div>
+
+<div class="meta-line">Jan 28, 2026</div>
+
+### [Noteworthy a cappella group shares Christ's light through music](https://universe.byu.edu/campus/noteworthy-a-capella-group-shares-christs-light-through-music){target="_blank"}
+
+:::
+
+::: {.g-col-12 .g-col-md-6 .story-card}
+
+<div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/4aiz2fwDVSY" title="Exploring the world of boxing fitness" loading="lazy" allowfullscreen></iframe></div>
+
+<div class="meta-line">Jan 14, 2026</div>
+
+### [Exploring the world of boxing fitness](https://universe.byu.edu/metro/exploring-the-world-of-boxing-fitness){target="_blank"}
+
+:::
+
+:::

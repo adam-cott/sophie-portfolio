@@ -17,10 +17,10 @@ website:
         text: Home
       - href: about.qmd
         text: About
-      - text: Projects
-        menu:
-          - href: projects/project-1.qmd
-            text: Project Name
+      - href: writing.qmd
+        text: Writing
+      - href: videos.qmd
+        text: Videos
 
 format:
   html:

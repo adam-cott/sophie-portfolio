@@ -5,11 +5,9 @@ title-block-banner: false
 
 ::: {.hero-banner .text-center}
 
-<img src="images/profile.jpg" alt="Sophia Howcroft" class="rounded-circle mb-3" width="280">
-
 <h1>Sophia Howcroft</h1>
 
-<p class="hero-tagline">Your current role or school<br>Your focus area</p>
+<p class="hero-tagline">Multimedia storyteller and content producer specializing in short-form video, social media content, and event coverage.</p>
 
 <a href="https://www.linkedin.com/in/sophia-media/" class="btn btn-outline-primary btn-sm" target="_blank">
   <i class="fab fa-linkedin"></i> LinkedIn
@@ -20,25 +18,30 @@ title-block-banner: false
 
 :::
 
-## Headline Section
+## About Me
 
-A short intro: who you are and what you care about.
+I'm a multimedia storyteller and content producer with a background in journalism from BYU. My work focuses on the intersection of social media content and professional video production.
 
-## Background
+## My Work
 
-Experience, roles, and accomplishments (with numbers where you have them).
-
-## Skills
-
-- **Area:** skill, skill, skill
-
-## Featured Projects
+::: {.grid}
 
 ::: {.g-col-12 .g-col-md-6 .card}
 
-<div class="meta-line">Tool 1 · Tool 2</div>
+<div class="meta-line">18 articles</div>
 
-### [Project Name](projects/project-1.qmd)
-One sentence on what this project did.
+### [Daily Universe Writing](writing.qmd)
+News and feature stories reported for BYU's student newsroom.
+
+:::
+
+::: {.g-col-12 .g-col-md-6 .card}
+
+<div class="meta-line">8 videos</div>
+
+### [Universe Live Videos](videos.qmd)
+Short video stories, from OcTUBAfest to a dirt-free garden.
+
+:::
 
 :::

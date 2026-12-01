@@ -4,8 +4,6 @@ title: "About Me"
 
 ::: {.hero-banner .text-center}
 
-<img src="images/profile.jpg" alt="Sophia Howcroft" class="rounded-circle mb-3" width="280">
-
 <h1>Sophia Howcroft</h1>
 
 <a href="https://www.linkedin.com/in/sophia-media/" class="btn btn-outline-primary btn-sm" target="_blank">
@@ -17,4 +15,4 @@ title: "About Me"
 
 :::
 
-A longer bio goes here: background, what drives you, and life outside work.
+I'm a multimedia storyteller and content producer with a background in journalism from BYU. My work focuses on the intersection of social media content and professional video production.
