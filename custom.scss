@@ -112,11 +112,11 @@ main.content {
 // ---- Hero banner (home + about) ----
 .hero-banner {
   text-align: center;
-  padding: 3.5rem 2rem;
+  padding: 3.5rem 2rem 1.5rem;
   background-color: var(--band);
   border-top: 1px solid var(--hairline);
   border-bottom: 1px solid var(--hairline);
-  margin-bottom: 3rem;
+  margin-bottom: 1rem;
   width: 100vw;
   position: relative;
   left: 50%;
@@ -307,3 +307,5 @@ code {
 
 html, body { overflow-x: clip; }
 #quarto-document-content:has(> .hero-banner) { padding-top: 0; }
+.hero-banner > :last-child { margin-bottom: 0; }
+.hero-banner + h2, .hero-banner + section > h2:first-child { margin-top: 0.5rem; }
