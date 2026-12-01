@@ -4,6 +4,8 @@ title: "About Me"
 
 ::: {.hero-banner .text-center}
 
+<img src="images/profile.jpg" alt="Sophia Howcroft" class="rounded-circle mb-3" width="260" height="260">
+
 <h1>Sophia Howcroft</h1>
 
 <a href="https://www.linkedin.com/in/sophia-media/" class="btn btn-outline-primary btn-sm" target="_blank">

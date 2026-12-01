@@ -5,6 +5,8 @@ title-block-banner: false
 
 ::: {.hero-banner .text-center}
 
+<img src="images/profile.jpg" alt="Sophia Howcroft" class="rounded-circle mb-3" width="260" height="260">
+
 <h1>Sophia Howcroft</h1>
 
 <p class="hero-tagline">Multimedia storyteller and content producer specializing in short-form video, social media content, and event coverage.</p>
