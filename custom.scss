@@ -304,3 +304,5 @@ code {
   display: block;
 }
 .video-embed iframe { width: 100%; height: 100%; border: 0; }
+
+body { overflow-x: clip; }
