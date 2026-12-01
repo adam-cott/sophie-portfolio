@@ -1,0 +1,26 @@
+---
+title: "Project Name"
+description: "One sentence on what this project did."
+date: "2026-01-01"
+categories: [Tool 1, Tool 2]
+---
+
+## The Problem
+
+What problem were you solving, and why did it matter?
+
+## What I Built and Why
+
+What you made and the key choices behind it.
+
+## How It Went
+
+Results, with real numbers where possible.
+
+## What I'd Do Differently
+
+An honest look back.
+
+## Tech Stack
+
+Tools used.

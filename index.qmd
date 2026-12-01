@@ -1,0 +1,44 @@
+---
+title: "Sophie"
+title-block-banner: false
+---
+
+::: {.hero-banner .text-center}
+
+<img src="images/profile.jpg" alt="Sophie" class="rounded-circle mb-3" width="280">
+
+<h1>Sophie [Last Name]</h1>
+
+<p class="hero-tagline">Your current role or school<br>Your focus area</p>
+
+<a href="https://www.linkedin.com/in/YOUR-LINKEDIN" class="btn btn-outline-primary btn-sm" target="_blank">
+  <i class="fab fa-linkedin"></i> LinkedIn
+</a>
+<a href="mailto:YOUR-EMAIL" class="btn btn-outline-primary btn-sm">
+  <i class="fa-solid fa-envelope"></i> Email
+</a>
+
+:::
+
+## Headline Section
+
+A short intro: who you are and what you care about.
+
+## Background
+
+Experience, roles, and accomplishments (with numbers where you have them).
+
+## Skills
+
+- **Area:** skill, skill, skill
+
+## Featured Projects
+
+::: {.g-col-12 .g-col-md-6 .card}
+
+<div class="meta-line">Tool 1 · Tool 2</div>
+
+### [Project Name](projects/project-1.qmd)
+One sentence on what this project did.
+
+:::

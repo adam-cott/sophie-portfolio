@@ -1,0 +1,20 @@
+---
+title: "About Me"
+---
+
+::: {.hero-banner .text-center}
+
+<img src="images/profile.jpg" alt="Sophie" class="rounded-circle mb-3" width="280">
+
+<h1>Sophie [Last Name]</h1>
+
+<a href="https://www.linkedin.com/in/YOUR-LINKEDIN" class="btn btn-outline-primary btn-sm" target="_blank">
+  <i class="fab fa-linkedin"></i> LinkedIn
+</a>
+<a href="mailto:YOUR-EMAIL" class="btn btn-outline-primary btn-sm">
+  <i class="fa-solid fa-envelope"></i> Email
+</a>
+
+:::
+
+A longer bio goes here: background, what drives you, and life outside work.
