@@ -47,3 +47,5 @@ Short video stories, from OcTUBAfest to a dirt-free garden.
 :::
 
 :::
+
+<div class="page-doodle"><img src="images/character-wave.png" alt="Sophia waving"></div>

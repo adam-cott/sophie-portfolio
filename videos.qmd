@@ -59,3 +59,5 @@ Video stories I produced for The Daily Universe.
 :::
 
 <p class="text-center my-4"><a class="btn btn-outline-primary" href="https://universe.byu.edu/sophia-howcroft" target="_blank">See all my work on The Daily Universe</a></p>
+
+<div class="page-doodle"><img src="images/character-filming.png" alt="Sophia filming with a video camera"></div>

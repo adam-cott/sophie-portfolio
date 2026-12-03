@@ -309,3 +309,13 @@ html, body { overflow-x: clip; }
 #quarto-document-content:has(> .hero-banner) { padding-top: 0; }
 .hero-banner > :last-child { margin-bottom: 0; }
 .hero-banner + h2, .hero-banner + section > h2:first-child { margin-top: 0.5rem; }
+
+// Sophia's doodle character at the bottom of each page
+.page-doodle {
+  text-align: center;
+  margin: 3rem auto 1rem;
+}
+.page-doodle img {
+  height: 180px;
+  width: auto;
+}
