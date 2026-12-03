@@ -10,26 +10,26 @@ $headings-font-family: $font-family-serif;
 $headings-font-weight: 600;
 
 // Palette
-$body-bg: #FAF7EE;
-$body-color: #24352A;
+$body-bg: #FFFDF5;
+$body-color: #2F4F38;
 
-$primary: #4E7A56;
+$primary: #5E7A5F;
 $link-color: $primary;
-$link-hover-color: #3A5E41;
+$link-hover-color: #2F4F38;
 
-$border-color: #CFDCC4;
+$border-color: #C8D5B9;
 
 /*-- scss:rules --*/
 
 :root {
-  --ink: #24352A;
-  --ink-muted: #5C6D5F;
-  --clay: #4E7A56;
-  --clay-dark: #3A5E41;
-  --band: #E3ECDA;
-  --page: #FAF7EE;
-  --card: #FFFDF7;
-  --hairline: #CFDCC4;
+  --ink: #2F4F38;
+  --ink-muted: #5E7A5F;
+  --clay: #5E7A5F;
+  --clay-dark: #2F4F38;
+  --band: #C8D5B9;
+  --page: #FFFDF5;
+  --card: #F3E9D2;
+  --hairline: #C8D5B9;
 }
 
 body {
@@ -38,18 +38,18 @@ body {
 
 // ---- Navbar ----
 .navbar {
-  background-color: #D7E5CC !important;
+  background-color: #2F4F38 !important;
   padding: 1rem 0;
 }
 
 .navbar-nav .nav-link {
-  color: var(--ink) !important;
+  color: #FFFDF5 !important;
   font-family: $font-family-sans-serif;
   letter-spacing: 0.01em;
 }
 
 .navbar-nav .nav-link:hover {
-  color: var(--clay) !important;
+  color: #C8D5B9 !important;
 }
 
 .dropdown-menu {
@@ -125,7 +125,7 @@ main.content {
 
 .hero-banner img.rounded-circle {
   border: 3px solid var(--card);
-  box-shadow: 0 2px 10px rgba(36, 53, 42, 0.15);
+  box-shadow: 0 2px 10px rgba(47, 79, 56, 0.15);
 }
 
 .hero-banner h1 {

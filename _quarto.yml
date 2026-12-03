@@ -11,7 +11,7 @@ website:
     card-style: summary
   favicon: images/favicon.png
   navbar:
-    background: "#D7E5CC"
+    background: "#2F4F38"
     left:
       - href: index.qmd
         text: Home
