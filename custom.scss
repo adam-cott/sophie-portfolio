@@ -315,6 +315,9 @@ html, body { overflow-x: clip; }
   text-align: center;
   margin: 3rem auto 1rem;
 }
+@media (min-width: 768px) {
+  .page-doodle { text-align: right; }
+}
 .page-doodle img {
   height: 180px;
   width: auto;
