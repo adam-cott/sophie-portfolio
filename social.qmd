@@ -12,14 +12,17 @@ Social video stories for BYU's student newsroom.
 
 ::: {.g-col-12 .g-col-md-4 .social-embed}
 <iframe src="https://www.instagram.com/reel/Dd9ZXhNlRbX/embed" title="Daily Universe reel" loading="lazy" allowfullscreen></iframe>
+<a class="embed-link" href="https://www.instagram.com/reel/Dd9ZXhNlRbX/" target="_blank">View on Instagram ↗</a>
 :::
 
 ::: {.g-col-12 .g-col-md-4 .social-embed}
 <iframe src="https://www.instagram.com/reel/DdSDSyhjnzL/embed" title="Daily Universe reel" loading="lazy" allowfullscreen></iframe>
+<a class="embed-link" href="https://www.instagram.com/reel/DdSDSyhjnzL/" target="_blank">View on Instagram ↗</a>
 :::
 
 ::: {.g-col-12 .g-col-md-4 .social-embed}
 <iframe src="https://www.instagram.com/reel/DeCnMEhijy6/embed" title="Daily Universe reel" loading="lazy" allowfullscreen></iframe>
+<a class="embed-link" href="https://www.instagram.com/reel/DeCnMEhijy6/" target="_blank">View on Instagram ↗</a>
 :::
 
 :::
@@ -32,14 +35,17 @@ Social media content as Ivy Hall Academy's social media manager.
 
 ::: {.g-col-12 .g-col-md-4 .social-embed}
 <iframe src="https://www.instagram.com/reel/Dfag3NSPk5w/embed" title="Ivy Hall Academy reel" loading="lazy" allowfullscreen></iframe>
+<a class="embed-link" href="https://www.instagram.com/reel/Dfag3NSPk5w/" target="_blank">View on Instagram ↗</a>
 :::
 
 ::: {.g-col-12 .g-col-md-4 .social-embed}
 <iframe src="https://www.instagram.com/reel/DgQuwj6ATXt/embed" title="Ivy Hall Academy reel" loading="lazy" allowfullscreen></iframe>
+<a class="embed-link" href="https://www.instagram.com/reel/DgQuwj6ATXt/" target="_blank">View on Instagram ↗</a>
 :::
 
 ::: {.g-col-12 .g-col-md-4 .social-embed}
 <iframe src="https://www.instagram.com/reel/DgdM8AKghXJ/embed" title="Ivy Hall Academy reel" loading="lazy" allowfullscreen></iframe>
+<a class="embed-link" href="https://www.instagram.com/reel/DgdM8AKghXJ/" target="_blank">View on Instagram ↗</a>
 :::
 
 :::
@@ -52,18 +58,22 @@ Content for Attend, a London healthcare charity, during my creative internship.
 
 ::: {.g-col-12 .g-col-md-6 .social-embed .linkedin}
 <iframe src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7472565632006393856" title="Attend LinkedIn post" loading="lazy" allowfullscreen></iframe>
+<a class="embed-link" href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7472565632006393856/" target="_blank">View on LinkedIn ↗</a>
 :::
 
 ::: {.g-col-12 .g-col-md-6 .social-embed .linkedin}
 <iframe src="https://www.linkedin.com/embed/feed/update/urn:li:share:7475138836528979971" title="Attend LinkedIn post" loading="lazy" allowfullscreen></iframe>
+<a class="embed-link" href="https://www.linkedin.com/feed/update/urn:li:share:7475138836528979971/" target="_blank">View on LinkedIn ↗</a>
 :::
 
 ::: {.g-col-12 .g-col-md-6 .social-embed .linkedin}
 <iframe src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7483144023164088322" title="Attend LinkedIn post" loading="lazy" allowfullscreen></iframe>
+<a class="embed-link" href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7483144023164088322/" target="_blank">View on LinkedIn ↗</a>
 :::
 
 ::: {.g-col-12 .g-col-md-6 .social-embed .linkedin}
 <iframe src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7488142718913892352" title="Attend LinkedIn post" loading="lazy" allowfullscreen></iframe>
+<a class="embed-link" href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7488142718913892352/" target="_blank">View on LinkedIn ↗</a>
 :::
 
 :::
@@ -76,6 +86,7 @@ A reel produced for the G20 Interfaith Forum (IF20).
 
 ::: {.g-col-12 .g-col-md-4 .social-embed}
 <iframe src="https://www.instagram.com/reel/Dek6TMTpxBe/embed" title="G20 Interfaith Forum reel" loading="lazy" allowfullscreen></iframe>
+<a class="embed-link" href="https://www.instagram.com/reel/Dek6TMTpxBe/" target="_blank">View on Instagram ↗</a>
 :::
 
 :::
