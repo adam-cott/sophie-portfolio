@@ -21,6 +21,8 @@ website:
         text: Writing
       - href: videos.qmd
         text: Videos
+      - href: social.qmd
+        text: Social Media
 
 format:
   html:

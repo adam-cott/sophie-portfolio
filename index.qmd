@@ -49,6 +49,15 @@ Short video stories, from OcTUBAfest to a dirt-free garden.
 
 :::
 
+::: {.g-col-12 .g-col-md-6 .g-start-md-4 .card}
+
+<div class="meta-line">Instagram &amp; LinkedIn</div>
+
+### [Social Media](social.qmd)
+Reels and posts for The Daily Universe, Ivy Hall Academy, Attend and the G20 Interfaith Forum.
+
+:::
+
 :::
 
 <div class="page-doodle"><img src="images/character-wave.png" alt="Sophia waving"></div>

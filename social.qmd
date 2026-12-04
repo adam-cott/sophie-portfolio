@@ -1,0 +1,83 @@
+---
+title: "Social Media"
+---
+
+Short-form video and social content I've produced for newsrooms, nonprofits and organizations.
+
+## The Daily Universe
+
+Social video stories for BYU's student newsroom.
+
+::: {.grid .social-grid}
+
+::: {.g-col-12 .g-col-md-4 .social-embed}
+<iframe src="https://www.instagram.com/reel/Dd9ZXhNlRbX/embed" title="Daily Universe reel" loading="lazy" allowfullscreen></iframe>
+:::
+
+::: {.g-col-12 .g-col-md-4 .social-embed}
+<iframe src="https://www.instagram.com/reel/DdSDSyhjnzL/embed" title="Daily Universe reel" loading="lazy" allowfullscreen></iframe>
+:::
+
+::: {.g-col-12 .g-col-md-4 .social-embed}
+<iframe src="https://www.instagram.com/reel/DeCnMEhijy6/embed" title="Daily Universe reel" loading="lazy" allowfullscreen></iframe>
+:::
+
+:::
+
+## Ivy Hall Academy
+
+Social media content as Ivy Hall Academy's social media manager.
+
+::: {.grid .social-grid}
+
+::: {.g-col-12 .g-col-md-4 .social-embed}
+<iframe src="https://www.instagram.com/reel/Dfag3NSPk5w/embed" title="Ivy Hall Academy reel" loading="lazy" allowfullscreen></iframe>
+:::
+
+::: {.g-col-12 .g-col-md-4 .social-embed}
+<iframe src="https://www.instagram.com/reel/DgQuwj6ATXt/embed" title="Ivy Hall Academy reel" loading="lazy" allowfullscreen></iframe>
+:::
+
+::: {.g-col-12 .g-col-md-4 .social-embed}
+<iframe src="https://www.instagram.com/reel/DgdM8AKghXJ/embed" title="Ivy Hall Academy reel" loading="lazy" allowfullscreen></iframe>
+:::
+
+:::
+
+## Attend (London)
+
+Content for Attend, a London healthcare charity, during my creative internship.
+
+::: {.grid .social-grid}
+
+::: {.g-col-12 .g-col-md-6 .social-embed .linkedin}
+<iframe src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7472565632006393856" title="Attend LinkedIn post" loading="lazy" allowfullscreen></iframe>
+:::
+
+::: {.g-col-12 .g-col-md-6 .social-embed .linkedin}
+<iframe src="https://www.linkedin.com/embed/feed/update/urn:li:share:7475138836528979971" title="Attend LinkedIn post" loading="lazy" allowfullscreen></iframe>
+:::
+
+::: {.g-col-12 .g-col-md-6 .social-embed .linkedin}
+<iframe src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7483144023164088322" title="Attend LinkedIn post" loading="lazy" allowfullscreen></iframe>
+:::
+
+::: {.g-col-12 .g-col-md-6 .social-embed .linkedin}
+<iframe src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7488142718913892352" title="Attend LinkedIn post" loading="lazy" allowfullscreen></iframe>
+:::
+
+:::
+
+## G20 Interfaith Forum
+
+A reel produced for the G20 Interfaith Forum (IF20).
+
+::: {.grid .social-grid}
+
+::: {.g-col-12 .g-col-md-4 .social-embed}
+<iframe src="https://www.instagram.com/reel/Dek6TMTpxBe/embed" title="G20 Interfaith Forum reel" loading="lazy" allowfullscreen></iframe>
+:::
+
+:::
+
+<div class="page-doodle"><img src="images/character-filming.png" alt="Sophia filming with a video camera"></div>
