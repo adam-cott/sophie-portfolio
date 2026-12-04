@@ -9,7 +9,8 @@ title-block-banner: false
 
 <h1>Sophia Howcroft</h1>
 
-<p class="hero-tagline">Multimedia storyteller and content producer specializing in short-form video, social media content, and event coverage.</p>
+<p class="hero-tagline">Journalist and digital storyteller sharing the stories behind people, organizations, and communities.</p>
+<!-- Alternate tagline saved for later: "Storyteller behind the camera, in the newsroom, and on social media." -->
 
 <a href="https://www.linkedin.com/in/sophia-media/" class="btn btn-outline-primary btn-sm" target="_blank">
   <i class="fab fa-linkedin"></i> LinkedIn
